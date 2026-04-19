@@ -1,15 +1,18 @@
-*.iml
+# Android
 .gradle
 /local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
+/.idea
 /build
+/app/build
 /captures
 .externalNativeBuild
-.cxx
-local.properties
+
+# Firebase (MUY IMPORTANTE)
+app/google-services.json
+
+# IntelliJ
+*.iml
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
